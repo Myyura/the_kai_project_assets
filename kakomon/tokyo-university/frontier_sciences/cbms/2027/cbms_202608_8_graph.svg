@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="465" viewBox="0 0 340 465">
+<title>条件 (A), (B) から構成される有向グラフ</title>
+<desc>7 頂点と 7 辺。AC から CU、UC から CU、CU から UU、UG、UA、UU から UG、UG から GA。</desc>
+<rect width="340" height="465" fill="white"/>
+<g>
+<path d="M101.67 64.27 L140.10 98.43" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="147.58,105.07 137.45,101.42 142.76,95.44" fill="#243447"/>
+<path d="M191.02 144.97 L241.00 192.45" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="248.25,199.34 238.25,195.35 243.76,189.55" fill="#243447"/>
+<path d="M170.00 154.00 L170.00 270.00" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="170.00,280.00 166.00,270.00 174.00,270.00" fill="#243447"/>
+<path d="M148.98 144.97 L99.00 192.45" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="91.75,199.34 96.24,189.55 101.75,195.35" fill="#243447"/>
+<path d="M238.33 64.27 L199.90 98.43" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="192.42,105.07 197.24,95.44 202.55,101.42" fill="#243447"/>
+<path d="M170.00 339.00 L170.00 365.00" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="170.00,375.00 166.00,365.00 174.00,365.00" fill="#243447"/>
+<path d="M91.56 239.40 L140.27 283.24" stroke="#243447" stroke-width="2.2" fill="none"/>
+<polygon points="147.70,289.93 137.59,286.21 142.94,280.27" fill="#243447"/>
+</g><g>
+<circle cx="80" cy="45" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="80" y="52" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">AC</text>
+<circle cx="170" cy="125" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="170" y="132" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">CU</text>
+<circle cx="170" cy="405" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="170" y="412" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">GA</text>
+<circle cx="270" cy="220" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="270" y="227" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">UA</text>
+<circle cx="260" cy="45" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="260" y="52" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">UC</text>
+<circle cx="170" cy="310" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="170" y="317" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">UG</text>
+<circle cx="70" cy="220" r="29" fill="#f4f8ff" stroke="#243447" stroke-width="2"/>
+<text x="70" y="227" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#17273b">UU</text>
+</g><text x="170" y="454" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#596777">作図：祭音Myyura</text></svg>
