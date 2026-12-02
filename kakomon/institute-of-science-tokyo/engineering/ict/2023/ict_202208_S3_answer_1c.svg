@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 198" width="495" height="198" role="img" aria-labelledby="title desc">
+  <title id="title">切符発行システムの状態遷移図</title>
+  <desc id="desc">初期状態は Q0。硬貨の投入がないと各状態にとどまる。100 円玉を投入すると Q0、Q1、Q2、Q0 の順に移り、Q2 から Q0 に戻るときだけ切符を発行する。ラベルは入力と出力を表す。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 4 L 0 8 z" fill="#273240"/>
+    </marker>
+  </defs>
+  <rect width="495" height="198" rx="4" fill="white"/>
+  <g stroke="#273240" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 8 91 H 44"/>
+    <path d="M 54 73 C 26 28 113 28 86 72"/>
+    <path d="M 231 73 C 203 28 290 28 263 72"/>
+    <path d="M 408 73 C 380 28 467 28 440 72"/>
+    <path d="M 96 91 H 221"/>
+    <path d="M 273 91 H 398"/>
+    <path d="M 424 117 C 424 179 70 179 70 117"/>
+  </g>
+  <g fill="white" stroke="#273240" stroke-width="2">
+    <circle cx="70" cy="91" r="24"/><circle cx="247" cy="91" r="24"/><circle cx="424" cy="91" r="24"/>
+  </g>
+  <g fill="#152232" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle">
+    <text x="70" y="98">Q₀</text><text x="247" y="98">Q₁</text><text x="424" y="98">Q₂</text>
+    <g font-size="18">
+      <text x="70" y="30">X₀ / Z₀</text><text x="247" y="30">X₀ / Z₀</text><text x="424" y="30">X₀ / Z₀</text>
+      <text x="158" y="79">X₁₀₀ / Z₀</text><text x="335" y="79">X₁₀₀ / Z₀</text>
+      <text x="247" y="188">X₁₀₀ / Z<tspan baseline-shift="sub" font-size="13">T</tspan></text>
+    </g>
+  </g>
+</svg>
